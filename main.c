@@ -14,6 +14,12 @@ int main(void)
     int b, e;
     printf("Enter two numbers: ");
     scanf("%d %d", &b, &e);
-    sum( b, e );
+    if ( b < e )
+    {
+        sum( b, e );
+    } else
+    {
+        sum( e, b );
+    }
     return 0;
 }
